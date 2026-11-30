@@ -34,7 +34,10 @@ export const metadata = {
   },
   description: siteDescription,
   verification: {
-    google: "uKYjbgbwTG0F2jbpyhMhikon3BjWIqbxZgmT_406MDA",
+    google: [
+      "uKYjbgbwTG0F2jbpyhMhikon3BjWIqbxZgmT_406MDA",
+      "Oy2Gy_mAv8LNDmx5w2e8KFQtQ2UefBfgD7W_IC_6UPo",
+    ],
   },
   openGraph: {
     title: siteTitle,
