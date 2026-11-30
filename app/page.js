@@ -88,6 +88,13 @@ export default function HomePage() {
       <section id="vprasaj">
         <div className="wrap">
           <div className="ask-section-grid">
+            <div className="ask-form-col">
+              <div className="section-head">
+                <span className="eyebrow">Vprašaj</span>
+                <h2>Pošlji vprašanje</h2>
+              </div>
+              <QaForm />
+            </div>
             <div className="ask-box">
               <div>
                 <span className="eyebrow on-dusk">Zastavi vprašanje</span>
@@ -112,13 +119,6 @@ export default function HomePage() {
                 </Link>
                 .
               </div>
-            </div>
-            <div className="ask-form-col">
-              <div className="section-head">
-                <span className="eyebrow">Vprašaj</span>
-                <h2>Pošlji vprašanje</h2>
-              </div>
-              <QaForm />
             </div>
           </div>
         </div>
