@@ -430,6 +430,10 @@ section{padding:88px 0;}
   border-radius:22px;
   padding:36px 32px;
   display:flex;flex-direction:column;gap:24px;
+  margin-top:108px;
+}
+@media (max-width:860px){
+  .ask-box{margin-top:0;}
 }
 .ask-box h2{font-size:1.5rem;max-width:none;}
 .ask-box p{color:rgba(255,255,255,0.72);margin-top:16px;max-width:none;}
