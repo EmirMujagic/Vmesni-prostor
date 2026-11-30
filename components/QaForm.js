@@ -37,7 +37,7 @@ export default function QaForm() {
   }
 
   return (
-    <form className="qa-form" id="vprasaj" onSubmit={handleSubmit}>
+    <form className="qa-form" onSubmit={handleSubmit}>
       <label htmlFor="ime">Ime</label>
       <input type="text" id="ime" name="ime" required />
 
