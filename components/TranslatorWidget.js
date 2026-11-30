@@ -5,13 +5,25 @@ import { phrases } from "../data/phrases";
 
 export default function TranslatorWidget() {
   const [current, setCurrent] = useState(0);
+  const [autoPlay, setAutoPlay] = useState(true);
 
   useEffect(() => {
+    if (!autoPlay) return;
     const timer = setInterval(() => {
       setCurrent((c) => (c + 1) % phrases.length);
     }, 5000);
     return () => clearInterval(timer);
-  }, []);
+  }, [autoPlay]);
+
+  const goNext = () => {
+    setAutoPlay(false);
+    setCurrent((c) => (c + 1) % phrases.length);
+  };
+
+  const goPrev = () => {
+    setAutoPlay(false);
+    setCurrent((c) => (c - 1 + phrases.length) % phrases.length);
+  };
 
   return (
     <div className="translator">
@@ -26,13 +38,14 @@ export default function TranslatorWidget() {
             <div key={i} className={`dot${i === current ? " active" : ""}`} />
           ))}
         </div>
-        <button
-          className="translate-btn"
-          aria-label="Naslednji prevod"
-          onClick={() => setCurrent((current + 1) % phrases.length)}
-        >
-          →
-        </button>
+        <div className="translator-arrows">
+          <button className="translate-btn" aria-label="Prejšnji prevod" onClick={goPrev}>
+            ←
+          </button>
+          <button className="translate-btn" aria-label="Naslednji prevod" onClick={goNext}>
+            →
+          </button>
+        </div>
       </div>
       <a className="btn-primary translator-cta" href="#vprasaj">
         Vstopi v prevajalnik
