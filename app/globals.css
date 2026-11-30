@@ -423,13 +423,15 @@ section{padding:88px 0;}
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:72px;
-  align-items:start;
+  align-items:stretch;
 }
 .ask-box{
   background:var(--dusk);color:var(--white);
   border-radius:22px;
   padding:36px 32px;
   display:flex;flex-direction:column;gap:24px;
+  height:100%;
+  justify-content:center;
 }
 .ask-box h2{font-size:1.5rem;max-width:none;}
 .ask-box p{color:rgba(255,255,255,0.72);margin-top:16px;max-width:none;}
