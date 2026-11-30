@@ -1,7 +1,7 @@
 :root{
   --ink:#2f4156;
-  --dusk:#2f4156;
-  --dusk-2:#3e5570;
+  --dusk:#6d8aa3;
+  --dusk-2:#80a0b8;
   --dusk-line:rgba(255,255,255,0.18);
   --ash:#c8d9e6;
   --ash-line:rgba(47,65,86,0.14);
@@ -30,7 +30,7 @@ html{scroll-behavior:smooth;}
 body{
   margin:0;
   background-color:var(--paper);
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cpath d='M-10 60 C 60 10, 100 10, 110 60 C 120 110, 60 120, 60 160 C 60 200, 160 200, 180 150 C 200 100, 280 100, 290 160 C 300 220, 220 230, 230 280 C 240 330, 340 320, 350 260 C 360 200, 440 210, 450 270 C 460 330, 530 320, 540 260' stroke='%23c8d9e6' stroke-opacity='0.06' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Cpath d='M-10 320 C 40 280, 90 300, 90 350 C 90 400, 10 410, 20 460 C 30 510, 120 500, 130 450 C 140 400, 230 400, 230 460 C 230 510, 320 510, 330 450 C 340 400, 420 410, 430 470 C 440 520, 520 510, 530 450' stroke='%23f7c9d4' stroke-opacity='0.1' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cpath d='M-10 60 C 60 10, 100 10, 110 60 C 120 110, 60 120, 60 160 C 60 200, 160 200, 180 150 C 200 100, 280 100, 290 160 C 300 220, 220 230, 230 280 C 240 330, 340 320, 350 260 C 360 200, 440 210, 450 270 C 460 330, 530 320, 540 260' stroke='%23c8d9e6' stroke-opacity='0.16' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Cpath d='M-10 320 C 40 280, 90 300, 90 350 C 90 400, 10 410, 20 460 C 30 510, 120 500, 130 450 C 140 400, 230 400, 230 460 C 230 510, 320 510, 330 450 C 340 400, 420 410, 430 470 C 440 520, 520 510, 530 450' stroke='%23f7c9d4' stroke-opacity='0.24' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat:repeat;
   background-size:520px 520px;
   color:var(--ink);
