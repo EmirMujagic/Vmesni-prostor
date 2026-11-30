@@ -1,6 +1,14 @@
 export default function sitemap() {
-  const base = "https://vmesni-prostor.vercel.app";
-  const routes = ["", "/blog", "/storitve", "/o-meni", "/kontakt"];
+  const base = "https://www.vmesniprostor.com";
+  const routes = [
+    "",
+    "/blog",
+    "/storitve",
+    "/o-meni",
+    "/kontakt",
+    "/pravno-obvestilo",
+    "/politika-zasebnosti-in-piskotki",
+  ];
 
   return routes.map((route) => ({
     url: `${base}${route}`,
