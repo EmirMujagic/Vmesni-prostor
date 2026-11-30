@@ -1,12 +1,14 @@
-import { Fredoka, Nunito, Space_Mono } from "next/font/google";
+import { Fraunces, Nunito, Space_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 
-const fredoka = Fredoka({
-  variable: "--font-fredoka",
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: "variable",
+  style: ["normal", "italic"],
+  axes: ["opsz", "SOFT", "WONK"],
 });
 
 const nunito = Nunito({
@@ -32,7 +34,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="sl" className={`${fredoka.variable} ${nunito.variable} ${spaceMono.variable}`}>
+    <html lang="sl" className={`${fraunces.variable} ${nunito.variable} ${spaceMono.variable}`}>
       <body>
         <Nav />
         {children}

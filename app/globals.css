@@ -7,12 +7,12 @@
   --ash-line:rgba(45,46,82,0.14);
   --paper:#f5f4fc;
   --peach:#f3dde2;
-  --gold:#b7b2ea;
-  --gold-deep:#9089dd;
+  --gold:#eda6c3;
+  --gold-deep:#dd7ca3;
   --sage:#3c7a63;
-  --sage-on-dusk:#e9e7fb;
-  --pink-tint:#f0d3da;
-  --blood:#b7b2ea;
+  --sage-on-dusk:#f7d9e4;
+  --pink-tint:#f5bdd3;
+  --blood:#eda6c3;
   --white:#ffffff;
   --muted:#5a5a78;
 }
@@ -29,15 +29,20 @@
 html{scroll-behavior:smooth;}
 body{
   margin:0;
-  background:var(--paper);
+  background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cpath d='M-10 60 C 60 10, 100 10, 110 60 C 120 110, 60 120, 60 160 C 60 200, 160 200, 180 150 C 200 100, 280 100, 290 160 C 300 220, 220 230, 230 280 C 240 330, 340 320, 350 260 C 360 200, 440 210, 450 270 C 460 330, 530 320, 540 260' stroke='%23eda6c3' stroke-opacity='0.16' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Cpath d='M-10 320 C 40 280, 90 300, 90 350 C 90 400, 10 410, 20 460 C 30 510, 120 500, 130 450 C 140 400, 230 400, 230 460 C 230 510, 320 510, 330 450 C 340 400, 420 410, 430 470 C 440 520, 520 510, 530 450' stroke='%23f5bdd3' stroke-opacity='0.5' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:repeat;
+  background-size:520px 520px;
   color:var(--ink);
   font-family:var(--font-nunito), sans-serif;
-  font-size:17px;
-  line-height:1.6;
+  font-size:18px;
+  font-weight:500;
+  line-height:1.65;
 }
 h1,h2,h3{
-  font-family:var(--font-fredoka), sans-serif;
-  font-weight:600;
+  font-family:var(--font-fraunces), serif;
+  font-weight:700;
+  font-style:italic;
   margin:0;
   letter-spacing:-0.01em;
 }
@@ -79,7 +84,7 @@ nav.site-nav .wrap{
   display:flex;align-items:center;justify-content:space-between;
   padding:18px 32px;
 }
-.logo{font-family:var(--font-fredoka), sans-serif;font-size:1.6rem;font-weight:600;letter-spacing:-0.01em;}
+.logo{font-family:var(--font-fraunces), serif;font-size:1.6rem;font-weight:600;letter-spacing:-0.01em;}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
 .logo-icon{height:88px;width:auto;display:block;}
 .logo span{color:var(--dusk);}
@@ -155,7 +160,7 @@ nav.site-nav .wrap{
   position:absolute;
   top:-30%;right:-10%;
   width:600px;height:600px;
-  background:radial-gradient(circle, rgba(183,178,234,0.16) 0%, transparent 70%);
+  background:radial-gradient(circle, rgba(237,166,195,0.16) 0%, transparent 70%);
   pointer-events:none;
   animation:glow-drift 10s ease-in-out infinite;
 }
@@ -169,7 +174,7 @@ nav.site-nav .wrap{
   position:absolute;
   top:-40%;left:-10%;
   width:420px;height:420px;
-  background:radial-gradient(circle, rgba(183,178,234,0.14) 0%, transparent 70%);
+  background:radial-gradient(circle, rgba(237,166,195,0.14) 0%, transparent 70%);
   pointer-events:none;
   animation:glow-drift 12s ease-in-out infinite;
 }
@@ -306,7 +311,7 @@ nav.site-nav .wrap{
 }
 .translator .eyebrow{margin-bottom:10px;}
 .translator-phrase{
-  font-family:var(--font-fredoka), sans-serif;
+  font-family:var(--font-fraunces), serif;
   font-style:italic;
   font-size:1.4rem;
   line-height:1.35;
@@ -401,7 +406,7 @@ section{padding:88px 0;}
   margin-bottom:14px;
 }
 .archive-card h3{
-  font-family:var(--font-fredoka), sans-serif;font-style:italic;font-weight:500;
+  font-family:var(--font-fraunces), serif;font-style:italic;font-weight:500;
   font-size:1.15rem;line-height:1.4;color:var(--dusk);
 }
 .archive-card p{
@@ -473,7 +478,7 @@ section{padding:88px 0;}
 }
 .qa-post:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(45,46,82,0.1);}
 .qa-post .qa-question{
-  font-family:var(--font-fredoka), sans-serif;font-style:italic;
+  font-family:var(--font-fraunces), serif;font-style:italic;
   font-size:1.15rem;color:var(--dusk);margin-bottom:12px;
 }
 .qa-post .qa-answer{color:var(--muted);font-size:0.98rem;margin:0;}
@@ -499,7 +504,7 @@ section{padding:88px 0;}
   align-items:start;
   transition:border-left-color 0.25s ease, background 0.25s ease, padding-left 0.25s ease;
 }
-.rung:hover{border-left-color:var(--gold-deep);background:rgba(183,178,234,0.08);padding-left:26px;}
+.rung:hover{border-left-color:var(--gold-deep);background:rgba(237,166,195,0.08);padding-left:26px;}
 .rung-tag{
   font-family:var(--font-space-mono), monospace;
   font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;
