@@ -100,9 +100,7 @@ export default function HomePage() {
                 <span className="eyebrow on-dusk">Zastavi vprašanje</span>
                 <h2>Imaš svoje vprašanje ali dilemo?</h2>
                 <p>
-                  Zastavi dilemo, dvom ali vprašanje. Na tvoje vprašanje odgovorim poglobljeno skozi
-                  prizmo strokovnosti in psihološkega znanja. Določena vprašanja objavim javno, brez
-                  razkritja tvojega imena, za namen pomoči ljudem v podobni stiski. Za osebno, poglobljeno
+                  Zastavi dilemo, dvom ali vprašanje, odgovorim ti osebno in strokovno. Za poglobljeno
                   svetovanje si oglej{" "}
                   <Link href="/storitve" style={{ color: "inherit", textDecoration: "underline" }}>
                     storitve
@@ -111,9 +109,8 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="ask-note">
-                <strong>Ta obrazec ne nadomešča nujne pomoči</strong>
-                Če gre za akutno stisko, samopoškodovanje ali ogroženost, poglej kontaktne podatke za nujno
-                pomoč na strani{" "}
+                <strong>Ne nadomešča nujne pomoči</strong>
+                V akutni stiski poglej kontakte na strani{" "}
                 <Link href="/kontakt" style={{ color: "inherit", textDecoration: "underline" }}>
                   Kontakt
                 </Link>
