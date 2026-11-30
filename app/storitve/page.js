@@ -2,8 +2,9 @@ import Reveal from "../../components/Reveal";
 import PageHeroAccent from "../../components/PageHeroAccent";
 
 export const metadata = {
-  title: "Storitve — Vmesni prostor",
-  description: "Od hitrega odgovora do rednega spremljanja, psihološko svetovanje za starše najstnikov.",
+  title: "Svetovanje za starše in mladostnike — Storitve | Vmesni prostor",
+  description:
+    "Psihološko svetovanje za starše in svetovanje za mladostnike, od hitrega odgovora do rednega spremljanja. Svetovanje psihologa, prilagojeno vaši situaciji.",
 };
 
 const rungs = [

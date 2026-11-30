@@ -5,6 +5,12 @@ import HeroScene from "../components/HeroScene";
 import Reveal from "../components/Reveal";
 import { examples } from "../data/examples";
 
+export const metadata = {
+  title: "Svetovanje za starše in mladostnike — brezplačna vprašanja | Vmesni prostor",
+  description:
+    "Psihološko svetovanje za starše in mladostnike. Brezplačno zastavite vprašanje ali si oglejte svetovanje psihologa, prilagojeno vaši situaciji.",
+};
+
 export default function HomePage() {
   return (
     <>
@@ -90,7 +96,7 @@ export default function HomePage() {
           <div className="ask-section-grid">
             <div className="ask-form-col">
               <div className="section-head">
-                <span className="eyebrow">Vprašaj</span>
+                <span className="eyebrow">Brezplačno vprašaj</span>
                 <h2>Pošlji vprašanje</h2>
               </div>
               <QaForm />
@@ -100,7 +106,7 @@ export default function HomePage() {
                 <span className="eyebrow on-dusk">Zastavi vprašanje</span>
                 <h2>Imaš svoje vprašanje ali dilemo?</h2>
                 <p>
-                  Zastavi dilemo, dvom ali vprašanje. Na tvoje vprašanje odgovorim poglobljeno skozi
+                  Zastavi dilemo, dvom ali vprašanje, popolnoma brezplačno. Na tvoje vprašanje odgovorim poglobljeno skozi
                   prizmo strokovnosti in psihološkega znanja. Določena vprašanja objavim javno, brez
                   razkritja tvojega imena, za namen pomoči ljudem v podobni stiski. Za osebno, poglobljeno
                   svetovanje si oglej{" "}
