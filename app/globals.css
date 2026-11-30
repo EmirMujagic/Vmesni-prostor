@@ -422,7 +422,7 @@ section{padding:88px 0;}
 .ask-section-grid{
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:48px;
+  gap:72px;
   align-items:stretch;
 }
 .ask-box{
@@ -446,25 +446,26 @@ section{padding:88px 0;}
 .ask-note strong{color:var(--white);display:block;margin-bottom:6px;font-family:var(--font-nunito), sans-serif;font-weight:600;}
 
 .qa-form{
-  background:var(--paper);
-  border-radius:18px;
-  padding:36px;
-  border:1px solid var(--ash-line);
-  max-width:640px;
+  background:var(--white);
+  border-radius:22px;
+  padding:40px;
+  box-shadow:0 20px 40px rgba(47,65,86,0.08);
+  max-width:560px;
 }
 .qa-form label{
   display:block;font-family:var(--font-nunito), sans-serif;
-  font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;
-  color:var(--sage);margin-bottom:8px;
+  font-size:0.92rem;font-weight:700;
+  color:var(--ink);margin-bottom:10px;
 }
 .qa-form input, .qa-form textarea{
-  width:100%;padding:12px 14px;border-radius:12px;
-  border:1px solid var(--ash-line);background:var(--white);
+  width:100%;padding:16px 18px;border-radius:14px;
+  border:none;background:var(--ash);
   font-family:var(--font-nunito), sans-serif;font-size:0.95rem;color:var(--ink);
-  margin-bottom:20px;
+  margin-bottom:28px;
 }
-.qa-form textarea{min-height:120px;resize:vertical;}
-.qa-form .form-note{font-size:0.82rem;color:var(--muted);margin-top:-8px;margin-bottom:20px;}
+.qa-form input::placeholder, .qa-form textarea::placeholder{color:var(--muted);opacity:0.7;}
+.qa-form textarea{min-height:130px;resize:vertical;}
+.qa-form .form-note{font-size:0.82rem;color:var(--muted);margin-top:-16px;margin-bottom:24px;}
 .qa-form .form-status{margin-top:16px;font-size:0.9rem;}
 .qa-form .form-status.ok{color:var(--sage);}
 .qa-form .form-status.err{color:#a33;}
