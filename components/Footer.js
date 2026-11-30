@@ -9,7 +9,7 @@ export default function Footer() {
           <Link href="/politika-zasebnosti-in-piskotki">Politika zasebnosti in piškotki</Link>
           <Link href="/pravno-obvestilo">Pravno obvestilo</Link>
         </div>
-        <div>Ljubljana</div>
+        <div>Slovenija</div>
       </div>
     </footer>
   );
