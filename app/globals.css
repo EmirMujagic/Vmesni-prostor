@@ -49,7 +49,7 @@ a{color:inherit;}
 .wrap{max-width:1320px;margin:0 auto;padding:0 32px;}
 
 .eyebrow{
-  font-family:var(--font-space-mono), monospace;
+  font-family:var(--font-nunito), sans-serif;
   font-size:0.74rem;
   font-weight:700;
   letter-spacing:0.14em;
@@ -325,7 +325,7 @@ nav.site-nav .wrap{
   margin:18px 0;
 }
 .translator-label{
-  font-family:var(--font-space-mono), monospace;
+  font-family:var(--font-nunito), sans-serif;
   font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;
   color:var(--gold);margin-bottom:8px;
 }
@@ -402,7 +402,7 @@ section{padding:88px 0;}
 }
 .archive-card:hover{transform:rotate(0deg) translateY(-3px);}
 .archive-card .tag{
-  font-family:var(--font-space-mono), monospace;font-size:0.68rem;
+  font-family:var(--font-nunito), sans-serif;font-size:0.68rem;
   letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);
   margin-bottom:14px;
 }
@@ -453,7 +453,7 @@ section{padding:88px 0;}
   max-width:640px;
 }
 .qa-form label{
-  display:block;font-family:var(--font-space-mono), monospace;
+  display:block;font-family:var(--font-nunito), sans-serif;
   font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;
   color:var(--sage);margin-bottom:8px;
 }
@@ -485,7 +485,7 @@ section{padding:88px 0;}
 .qa-post .qa-answer{color:var(--muted);font-size:0.98rem;margin:0;}
 .qa-post .qa-answer + .qa-answer{margin-top:12px;}
 .qa-post .qa-date{
-  font-family:var(--font-space-mono), monospace;font-size:0.68rem;
+  font-family:var(--font-nunito), sans-serif;font-size:0.68rem;
   letter-spacing:0.08em;text-transform:uppercase;color:var(--gold-deep);
   margin-bottom:10px;display:block;
 }
@@ -507,7 +507,7 @@ section{padding:88px 0;}
 }
 .rung:hover{border-left-color:var(--gold-deep);background:rgba(237,166,195,0.08);padding-left:26px;}
 .rung-tag{
-  font-family:var(--font-space-mono), monospace;
+  font-family:var(--font-nunito), sans-serif;
   font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;
   color:var(--sage);
   padding-top:4px;
@@ -515,7 +515,7 @@ section{padding:88px 0;}
 .rung h3{font-size:1.15rem;font-weight:600;font-family:var(--font-nunito), sans-serif;}
 .rung p{margin-top:8px;color:var(--muted);font-size:0.95rem;max-width:440px;}
 .rung-price{
-  text-align:right;font-family:var(--font-space-mono), monospace;
+  text-align:right;font-family:var(--font-nunito), sans-serif;
   font-size:0.9rem;color:var(--dusk);font-weight:600;padding-top:4px;
 }
 .rung-price small{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px;font-family:var(--font-nunito), sans-serif;}
@@ -556,7 +556,7 @@ section{padding:88px 0;}
 }
 .about-card .role{font-weight:600;font-size:1.05rem;}
 .about-card .cred{
-  font-family:var(--font-space-mono), monospace;
+  font-family:var(--font-nunito), sans-serif;
   font-size:0.78rem;color:var(--sage);
   margin-top:6px;letter-spacing:0.02em;
 }
