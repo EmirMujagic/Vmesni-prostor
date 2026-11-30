@@ -1,14 +1,18 @@
-import { Fraunces, Nunito, Space_Mono } from "next/font/google";
+import { Baloo_2, Caveat, Nunito, Space_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
-  subsets: ["latin"],
-  weight: "variable",
-  style: ["normal", "italic"],
-  axes: ["opsz", "SOFT", "WONK"],
+const baloo = Baloo_2({
+  variable: "--font-baloo",
+  subsets: ["latin", "latin-ext"],
+  weight: ["600", "700", "800"],
+});
+
+const caveat = Caveat({
+  variable: "--font-caveat",
+  subsets: ["latin", "latin-ext"],
+  weight: ["600", "700"],
 });
 
 const nunito = Nunito({
@@ -34,7 +38,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="sl" className={`${fraunces.variable} ${nunito.variable} ${spaceMono.variable}`}>
+    <html lang="sl" className={`${baloo.variable} ${caveat.variable} ${nunito.variable} ${spaceMono.variable}`}>
       <body>
         <Nav />
         {children}
