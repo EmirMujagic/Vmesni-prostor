@@ -1,8 +1,9 @@
 import PageHeroAccent from "../../components/PageHeroAccent";
 
 export const metadata = {
-  title: "O meni — Vmesni prostor",
-  description: "Kristina Cvetković, mag. psihologije, kdo je z vami v Vmesnem prostoru.",
+  title: "O meni — psihološko svetovanje za starše in mladostnike | Vmesni prostor",
+  description:
+    "Kristina Cvetković, mag. psihologije, ponuja psihološko svetovanje za starše in mladostnike. Kdo je z vami v Vmesnem prostoru.",
 };
 
 export default function OMeniPage() {
