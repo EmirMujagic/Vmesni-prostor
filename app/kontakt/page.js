@@ -32,13 +32,18 @@ export default function KontaktPage() {
                 <a href="mailto:vmesniprostor@gmail.com">vmesniprostor@gmail.com</a>
               </div>
             </div>
-            <div className="contact-note">
-              <strong>Ta stran ne nadomešča nujne pomoči</strong>
-              Če gre za akutno stisko, samopoškodovanje ali ogroženost, pokličite 112 (nujna medicinska
-              pomoč), TOM telefon za otroke in mladostnike (116 111, vsak dan 12.–20. ure), Klic v duševni
-              stiski (01 520 99 00, 19.–7. ure) ali Zaupni telefon Samarijan (116 123, 24 ur).
-            </div>
           </div>
+        </div>
+
+        <div className="emergency-help">
+          <h3>Nujna pomoč</h3>
+          <p>Ta stran ne nadomešča nujne pomoči. Če gre za akutno stisko, samopoškodovanje ali ogroženost:</p>
+          <ul>
+            <li><strong>112</strong> — nujna medicinska pomoč</li>
+            <li><strong>116 111</strong> — TOM telefon za otroke in mladostnike (vsak dan 12.–20. ure)</li>
+            <li><strong>01 520 99 00</strong> — Klic v duševni stiski (19.–7. ure)</li>
+            <li><strong>116 123</strong> — Zaupni telefon Samarijan (24 ur)</li>
+          </ul>
         </div>
       </div>
     </section>
