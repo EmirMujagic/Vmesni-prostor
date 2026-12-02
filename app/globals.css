@@ -150,7 +150,7 @@ nav.site-nav .wrap{
 .hero{
   background:var(--dusk);
   color:var(--paper);
-  padding:88px 0 96px;
+  padding:88px 0 64px;
   position:relative;
   overflow:hidden;
 }
@@ -245,7 +245,7 @@ nav.site-nav .wrap{
 .hero-hands-bouquet{
   position:relative;
   width:100%;
-  height:420px;
+  height:320px;
 }
 .hhb-flower-row{
   position:absolute;
