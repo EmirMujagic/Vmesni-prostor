@@ -6,8 +6,8 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 const links = [
-  { href: "/", label: "Prevajalnik" },
-  { href: "/blog", label: "Blog" },
+  { href: "/", label: "Vmesni prostor" },
+  { href: "/blog", label: "Prevajalnik" },
   { href: "/storitve", label: "Storitve" },
   { href: "/o-meni", label: "O meni" },
   { href: "/kontakt", label: "Kontakt" },
