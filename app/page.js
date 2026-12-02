@@ -6,7 +6,7 @@ import Reveal from "../components/Reveal";
 import { examples } from "../data/examples";
 
 export const metadata = {
-  title: "Svetovanje za starše in mladostnike — brezplačna vprašanja | Vmesni prostor",
+  title: "Psihološko svetovanje za starše in mladostnike | Vmesni prostor",
   description:
     "Psihološko svetovanje za starše in mladostnike. Brezplačno zastavite vprašanje ali si oglejte svetovanje psihologa, prilagojeno vaši situaciji.",
 };
