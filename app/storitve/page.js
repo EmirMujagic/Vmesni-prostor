@@ -12,16 +12,22 @@ const rungs = [
     tag: "Enkratno",
     title: "Kratek posvet",
     text: "45-minutni video pogovor za eno konkretno dilemo, kadar želite razmisliti na glas in dobiti usmeritev.",
+    price: "45 €",
+    priceNote: "45 min",
   },
   {
     tag: "Redno",
     title: "Spremljanje skozi obdobje",
     text: "3–5 sej za izzive, ki se ne rešijo v enem pogovoru, sprememba vedenja, daljši konflikt, prehodno obdobje.",
+    price: "45 €",
+    priceNote: "na sejo",
   },
   {
     tag: "Skupinsko",
     title: "Podporna skupina za starše",
     text: "Manjša, redno se sestajajoča skupina staršev, prostor za izmenjavo izkušenj in skupno delo skozi daljše obdobje, pod mojim strokovnim vodstvom.",
+    price: "30 €",
+    priceNote: "na osebo",
   },
 ];
 
@@ -86,10 +92,17 @@ export default function StoritvePage() {
                     <h3>{r.title}</h3>
                     <p>{r.text}</p>
                   </div>
+                  <div className="rung-price">
+                    {r.price}
+                    <small>{r.priceNote}</small>
+                  </div>
                 </div>
               </Reveal>
             ))}
           </div>
+          <p style={{ marginTop: 24, color: "var(--muted)", fontSize: "0.9rem" }}>
+            Mladi do 26. leta starosti imajo 10 % popust.
+          </p>
         </div>
       </section>
     </>
