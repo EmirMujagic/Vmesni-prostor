@@ -2,7 +2,7 @@ import QaList from "../../components/QaList";
 import PageHeroAccent from "../../components/PageHeroAccent";
 
 export const metadata = {
-  title: "Blog — Vmesni prostor",
+  title: "Prevajalnik — Vmesni prostor",
   description: "Vprašanja bralcev in odgovori, psihološka podpora staršem najstnikov.",
 };
 
@@ -12,7 +12,7 @@ export default function BlogPage() {
       <div className="page-hero">
         <PageHeroAccent />
         <div className="wrap">
-          <span className="eyebrow on-dusk">Blog</span>
+          <span className="eyebrow on-dusk">Prevajalnik</span>
           <h1>Vprašanja bralcev in odgovori</h1>
           <p>
             Nekatera vprašanja in odgovore objavljam javno, ker si želim, da je Vmesni prostor dostopen
