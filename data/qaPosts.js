@@ -2,6 +2,16 @@
 // PRIMER VSEBINE: ta dva zapisa sta placeholder, zamenjaj/dodaj prave objave ko dobiš prva vprašanja.
 export const qaPosts = [
   {
+    date: "December 2026",
+    question:
+      "Otrok se vsako jutro zbudi s slabostjo in pravi, da ga boli glava ter da ne more v šolo. Preverili smo, otrok je zdrav. Kaj naj naredimo?",
+    answer: [
+      "Otrok se v tem primeru verjetno izogiba šoli zaradi strahu pred neuspehom ali nečesa, kar se je v šoli zgodilo in kar zanj predstavlja situacijo, ki je po njegovi oceni ne more obvladati.",
+      "Vedenjski vzorec izogibanja se s tem krepi: ker otrok v šolo ne hodi, nima dovolj priložnosti, da bi se preizkusil in pridobil novo izkušnjo, ki bi mu pokazala, da situacijo vendarle zmore. Starši z opravičevanjem ur pogosto nehote zapadejo v past, v kateri posredno podpirajo prav ta vzorec izogibanja.",
+      "Če se tak vzorec ne naslovi pravočasno, se lahko izogibanje poglablja in sčasoma razvije v anksioznost, za katero je potrebna celostna obravnava.",
+    ],
+  },
+  {
     date: "Avgust 2026",
     question: "Najstnik se popolnoma zapre vase in noče o ničemer govoriti, je to normalno?",
     answer: [

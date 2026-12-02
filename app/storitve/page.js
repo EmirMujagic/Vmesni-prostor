@@ -10,7 +10,7 @@ export const metadata = {
 const rungs = [
   {
     tag: "Enkratno",
-    title: "Kratek posvet",
+    title: "Enkratni posvet",
     text: "45-minutni video pogovor za eno konkretno dilemo, kadar želite razmisliti na glas in dobiti usmeritev.",
     price: "45 €",
     priceNote: "45 min",
