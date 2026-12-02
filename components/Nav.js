@@ -22,7 +22,7 @@ export default function Nav() {
       <div className="wrap">
         <Link href="/" className="logo" onClick={() => setOpen(false)}>
           <Image src="/logo.png" alt="Vmesni prostor" width={44} height={44} className="logo-icon" style={{ height: 44, width: "auto" }} />
-          Vmesni <span>prostor</span>
+          <span className="logo-text">Vmesni <span>prostor</span></span>
         </Link>
         <ul className="nav-links">
           {links.map((link) => (

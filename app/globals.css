@@ -589,7 +589,7 @@ section{padding:88px 0;}
 .emergency-help h3{font-size:1.1rem;color:var(--dusk);margin-bottom:18px;}
 .emergency-help ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
 .emergency-help li{color:var(--muted);font-size:0.95rem;}
-.emergency-help li strong{color:var(--ink);margin-right:6px;}
+.emergency-help li strong{color:var(--gold-deep);margin-right:6px;}
 
 /* FOOTER */
 footer.site-footer{padding:32px 0;background:var(--paper);border-top:1px solid var(--ash-line);}
