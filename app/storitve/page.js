@@ -101,7 +101,7 @@ export default function StoritvePage() {
             ))}
           </div>
           <p style={{ marginTop: 24, color: "var(--muted)", fontSize: "0.9rem" }}>
-            Mladi do 26. leta starosti imajo 10 % popust.
+            Do 26. leta starosti: 10 % popust.
           </p>
         </div>
       </section>
